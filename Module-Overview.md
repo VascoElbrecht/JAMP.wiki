@@ -13,7 +13,7 @@ The JAMP pipeline works by running nodules. The following gives a short overview
 ## Cutadapt()
 * Use [Cutadapt](http://cutadapt.readthedocs.io/en/stable/installation.html) to trimm away primers from the sequences.
 * Does include primer sequences for commonly used primers (use the primer name instead of the sequence).
-* You can provide a single primer for forward or reverse or a list of primers for all samples if multiple primers are used in the library.
+* You can provide a single primer for `forward` or `reverse` or a list of primers for all samples if multiple primers are used in the library.
 
 
 
