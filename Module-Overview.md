@@ -16,6 +16,10 @@ The JAMP pipeline works by running nodules. The following gives a short overview
 * Does include primer sequences for commonly used primers (use the primer name instead of the sequence).
 * You can provide a single primer for `forward` or `reverse` or a list of primers for all samples if multiple primers are used in the library.
 
+### U_truncate()
+* Remove X base pairs from the left and / or right of all sequences in the files.
+
+
 
 
 
