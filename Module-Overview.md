@@ -25,7 +25,8 @@ Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/)
 * Uses Cutadapt to discard sequences blow `min` or above 'max' sequence length.
 * Can also define a range around a expected size with `plusminus=c(250, 10)`.
 
-
+### U_max_ee()
+* Quality filter sequences based on expected errors (superior to mean Phred score filtering!)
 
 
 
