@@ -23,8 +23,12 @@ Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/)
 
 ### Minmax()
 * Uses Cutadapt to discard sequences blow `min` or above 'max' sequence length.
-* Can also define a range around a expected size with `plusminus=c(250, 10)`
+* Can also define a range around a expected size with `plusminus=c(250, 10)`.
 
 
 
 
+
+
+
+ 
