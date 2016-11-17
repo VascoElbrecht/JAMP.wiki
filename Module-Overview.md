@@ -21,7 +21,9 @@ Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/)
 ### U_truncate()
 * Remove X base pairs from the left and / or right of all sequences in the files.
 
-
+### Minmax()
+* Uses Cutadapt to discard sequences blow `min` or above 'max' sequence length.
+* Can also define a range around a expected size with `plusminus=c(250, 10)`
 
 
 
