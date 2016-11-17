@@ -28,8 +28,12 @@ Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/)
 ### U_max_ee()
 * Quality filter sequences based on expected errors (superior to mean Phred score filtering!)
 
-
-
+### U_cluster_otus()
+All in one clustering script, outputs a cleaned up OTU table!
+* performs dereliction of reads (for mapping against OTUs).
+* All samples are pooled, dereplicated, `minsize` applied and reads clustered with Usearch `cluster_otus`(includes chimera removal).
+* All reads (inc singletons) are mapped against the OUTs to generate a initial OTU table.
+* A subset of OTU table can then generated (e.g. 0.01% min abundance of OTUs in at least one sample) with additional consideration of replicates.
 
 
  
