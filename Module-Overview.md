@@ -28,8 +28,10 @@ Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/)
 ### U_max_ee()
 * Quality filter sequences based on expected errors (superior to mean Phred score filtering!)
 
+### U_subset()
+* Generate sequence subset (to have all samples on the same sequencing depth `sample_size`).
 ### U_fastq_2_fasta()
-* Convert fastq files to fasta files (will also count your sequences!)
+* Convert fastq files to fasta files (will also count your sequences!).
 
 ### U_cluster_otus()
 All in one clustering script, outputs a cleaned up OTU table!
