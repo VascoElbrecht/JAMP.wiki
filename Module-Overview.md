@@ -40,5 +40,10 @@ All in one clustering script, outputs a cleaned up OTU table!
 * All reads (inc singletons) are mapped against the OUTs to generate a initial OTU table.
 * A subset of OTU table can then generated (e.g. 0.01% min abundance of OTUs in at least one sample) with additional consideration of replicates.
 
-
+### Denoise
+* Performs read denoising to extract haplotype level sequence information.
+* Low abundant reads are removed from each sample as specified with `minsize = 10`, `minrelsize = 0.001`(%).
+* All samples are pooled and denoised with unoise3 (lower `unoise_alpha` value = more strict filtering)
+* To group the obtained haplotypes together, they are clustered into OTUs (cluster_otus, 3% similarity)
+* 
  
