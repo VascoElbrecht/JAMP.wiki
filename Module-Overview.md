@@ -45,5 +45,5 @@ All in one clustering script, outputs a cleaned up OTU table!
 * Low abundant reads are removed from each sample as specified with `minsize = 10`, `minrelsize = 0.001`(%).
 * All samples are pooled and denoised with unoise3 (lower `unoise_alpha` value = more strict filtering)
 * To group the obtained haplotypes together, they are clustered into OTUs (cluster_otus, 3% similarity)
-* 
+* `minrelsize=0.001` can be used for initial filtering, by discarding low abundant haplotypes.
  
