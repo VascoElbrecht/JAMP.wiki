@@ -1,0 +1,1 @@
+JAMP comes with a denoising module which can be used to extract haplotype sequences from metabarcoding datasets ([See PeerJPrePrint](https://peerj.com/preprints/3269/)). 
