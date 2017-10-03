@@ -16,11 +16,13 @@ Future `Denoise()` version might feature a selection of different denoising algo
 
 **C) OTU clustering + haplotype table**
 
-After read denoising
+After read denoising, many sequences affected by errors should have been removed. However, not all true haplotypes can be removed from the sequencing noise, especially the low abundant ones. Here additional filtering is required. Also, haplotypes which did remain after read-denoising should be grouped together by taxon, so the results can be analyzed further.
+Thus read clustering using Usearch is applied (`cluster_otus`) to the denoised reads using 3% sequence similarity threshold, followed by exact matching all samples against the resulting OTU list. The resulting haplotype table gives information on which haplotypes are present in which samples, and how they group together into OTUs (`Raw_haplotable.csv`). 
 
+**D) Additional threshold based filtering**
 
+The raw haplotpye table is the basis for the next threshold-based filtering steps. All OTUs below `OTUmin = 0.01`% relative abundance in at least one sample are discarded. Further, all haplotypes below `minrelsize=0.001`% relative abundance in at least one sample are discarded. This removes low abundant OTUs likely affected by noise, and also rare haplotypes across the dataset which might be sequences affected by artifacts, despite sequence denoising. The `Denoise()` command does stop here and produces a filtered OTU table as well as fasta files containing the true haplotypes. 
 
+**Recommended additional filtering step:** To increase the reliability of the results haplotypes within each OTU should be additionally filtered (rather ten discarding low abundant haplotypes more aggressively using `minrelsize`. Thus within each OTU for each individual sample haplotypes below e.g. 5% relative abundance should be set to 0 abundance (this is currently not implemented in the package, as the cut-off threshold might vary. It has to be stressed that this filtering step will remove a large proportion of correct haplotypes, but also decreases the probability to include sequences affected by errors in the analysis. This filtering step might not be appropriate for all analysis, but helpful if e.g. haplotype networks or maps should be generated (to observe the main patterns abundant haplotypes are sufficient).
 
-
-
-
+**optionally:** Cut off can lead to edge effects, and OTUs which have very little abundance in certain samples could be affected by edge effects and noise. While low abundant OTUs are already discarded globally with `OTUmin = 0.01` and rare haplotypes are removed with `minrelsize=0.001`, additionally (within individual samples) discarding OTUs with a sequence abundance of e.g. below 200 could further reduce noise in the data.
