@@ -30,4 +30,5 @@ Cut off filtering will always lead to edge effects. However, OTUs which have ver
 Additionally, for data sets with many samples (e.g. more than 30), presence-based filtering can be useful. This can be done by discarding haplotypes which are not present in at least `minHaploPresence=1` sample, or similarly OTUs which are not present in at least `minOTUPresence=1` samples. Both values are set to `1` by default (meaning that all OTUs and haplotypes will remain in the dataset).
 
 **Tipp**
+
 Wih the grep pattern defined in `renameSamples="(.*_.*)_cut.*")` the sample names in the output tables can be changed. This can be used so sample names are containing only the sample ID instead of the processing history added in the file names when using the JAMP pipeline.
