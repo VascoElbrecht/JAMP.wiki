@@ -21,7 +21,7 @@ Thus read clustering using Usearch is applied (`cluster_otus`) to the denoised r
 
 **D) Additional threshold based filtering**
 
-The raw haplotpye table is the basis for the next threshold-based filtering steps. All OTUs below `OTUmin = 0.01`% relative abundance in at least one sample are discarded. Further, all haplotypes below `minhaplosize=0.001`% relative abundance in at least one sample are discarded. This removes low abundant OTUs likely affected by noise, and also rare haplotypes across the dataset which might be sequences affected by artifacts, despite sequence denoising.
+The raw haplotpye table is the basis for the next threshold-based filtering steps. All OTUs below `OTUmin = 0.01`% relative abundance in at least one sample are discarded. Further, all haplotypes below `minhaplosize=0.003`% relative abundance in at least one sample are discarded. This removes low abundant OTUs likely affected by noise, and also rare haplotypes across the dataset which might be sequences affected by artifacts, despite sequence denoising.
 
 To increase the reliability of the results haplotypes within each OTU should be additionally filtered (rather ten discarding low abundant haplotypes more aggressively using `minhaplosize`. Thus within each OTU for each individual sample haplotypes below e.g. 5% relative abundance can be set to 0 abundance with `withinOTU = 5`. It has to be stressed that this filtering step will remove a large proportion of correct haplotypes, but also decreases the probability to include sequences affected by errors in the analysis. This filtering step might not be appropriate for all analysis, but helpful if e.g. haplotype networks or maps should be generated (to observe the main patterns abundant haplotypes are sufficient).
 
