@@ -3,7 +3,7 @@ JAMP follows a [Usearch](https://www.drive5.com/usearch/manual/) based workflow 
 _Make sure to check out the more extensive documentation in the [Tutorial folder](https://github.com/VascoElbrecht/JAMP/tree/master/Tutorial)!_ We are looking here at a small mock sample data set from ([Leray & Knowlton, 2017](https://peerj.com/articles/3006/))
  
  
-**1) Demultiplexing and Prefiltering**
+### 1) Demultiplexing and Prefiltering
 
 Usually, several samples are multiplexed on the same sequencing run, which have to be demultiplexed based on inline tags `Demultiplexing_shifted()` or might already be separated if Illumina Indexing is used. Demultiplexing with JAMP requires a csv table containing tags and an additional table indicating the used primer combinations. If using illumina indexing your samples might be already demultiplexed, in which case you can directly proceed to the paired-end merging step `U_merge_PE()`. Notice that PE merging currently requires your files to end with `r1.txt` & `r2.txt` (this will be more flexible in future versions). Also all modules starting with an **U** rely on [Usearch](https://www.drive5.com/usearch/manual/) ([Edgar 2013](https://www.nature.com/articles/nmeth.2604)).
 
@@ -14,7 +14,7 @@ Once primers are trimmed and all reads are in the same orientation, additional [
 
 The prefiltered data could further be subsampled `U_subset()` if the sequencing depth is massively different, but usually, I like to convert the abundances of the final OTU table into relative abundance (to avoid the stochastic effects of subsampling).
 
-**2) OTU clustring**
+## 2) OTU clustring
 
   
  
