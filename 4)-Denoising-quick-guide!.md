@@ -38,11 +38,11 @@ The `Denoise()` function produces many output files! Usually, you want to use th
 Plase, notice that the haplotypes are clustered by 3% similarity into OTUs so one can figure out which belong together.
 
 Here is an explanation of additional files created in **`_data`**:
-`1_derep` - As unoise3 discards abundance information, and to make sure all samples use the same haplotype names, sequences are renamed in this step to retain this information (renamed files saved in `2_renamed`).
-`3_unoise`- Sequences that are discarded as part of the unoise3 step are also removed from the individual files, which are then matched to the haplotype list to generate a haplotype table (similar to an OTU table). This haplotype list is also clustered with 3% similarity to identify which haplotypes belong together.
-`4_denoised` - Next, the haplotype table is generated and subjected to several abundance based filtering steps.
+* `1_derep` - As unoise3 discards abundance information, and to make sure all samples use the same haplotype names, sequences are renamed in this step to retain this information (renamed files saved in `2_renamed`).
+* `3_unoise`- Sequences that are discarded as part of the unoise3 step are also removed from the individual files, which are then matched to the haplotype list to generate a haplotype table (similar to an OTU table). This haplotype list is also clustered with 3% similarity to identify which haplotypes belong together.
+* `4_denoised` - Next, the haplotype table is generated and subjected to several abundance based filtering steps.
 
 Additionally, statistics and plots are provided in the **`_stats`** folder:
-`1_derep_logs.txt` and `2_unoise.txt` - unoise / vsearch logs
-`E_Haplotype_presence.pdf` - Histogram showing the presence of haplotpyes across samples (and cut off `minHaploPresence=1`)
-`E_OTU_presence_across_samples.pdf`- Plot showing the presence of OTUs across samples (and cut off `minOTUPresence=1`)
+* `1_derep_logs.txt` and `2_unoise.txt` - unoise / vsearch logs
+* `E_Haplotype_presence.pdf` - Histogram showing the presence of haplotpyes across samples (and cut off `minHaploPresence=1`)
+* `E_OTU_presence_across_samples.pdf`- Plot showing the presence of OTUs across samples (and cut off `minOTUPresence=1`)
