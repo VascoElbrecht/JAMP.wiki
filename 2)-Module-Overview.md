@@ -3,6 +3,9 @@ The JAMP pipeline works by running nodules. The following gives a short overview
 Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/).
 
 # Processing Modules
+### Empty_folder()
+* Generates an empty folder, in which in the `_data` section files can be placed. This is useful if you want to for example process data that is already demultiplexed or pool data from several runs.
+
 ### Demultiplexing_shifted()
 * Demultiplex one or several Illumina metabarcoding datasets using inline fusion primer derived tags.
 * Includes tagging tables for commonly used primer sets at Leeselab (`tags="BF_BR"`).
