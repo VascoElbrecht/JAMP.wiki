@@ -17,9 +17,10 @@ Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/)
 * Build reverse complement of selected reads (`RC= ...`).
 
 ### Cutadapt()
-* Use [Cutadapt](http://cutadapt.readthedocs.io/en/stable/installation.html) to trimm away primers from the sequences.
+* Use [Cutadapt](http://cutadapt.readthedocs.io/en/stable/installation.html) to trim away primers from the sequences.
 * Does include primer sequences for commonly used primers (use the primer name instead of the sequence).
 * You can provide a single primer for `forward` or `reverse` or a list of primers for all samples if multiple primers are used in the library.
+* If the sample has been sequenced from forward and reverse direction in parallel, activate `bothsides=T` to detect primers in both directions and orient all reads the same way. This will be the case with e.g. TruSeq library preparation methods.
 
 ### U_truncate()
 * Remove X base pairs from the left and / or right of all sequences in the files.
@@ -40,7 +41,7 @@ Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/)
 All in one clustering script, outputs a cleaned up OTU table!
 * performs dereliction of reads (for mapping against OTUs).
 * All samples are pooled, dereplicated, `minsize` applied and reads clustered with Usearch `cluster_otus`(includes chimera removal).
-* All reads (inc singletons) are mapped against the OUTs to generate a initial OTU table.
+* All reads (inc singletons) are mapped against the OUTs to generate an initial OTU table.
 * A subset of OTU table can then generated (e.g. `filter=0.01`% min abundance of OTUs in at least one sample) with additional consideration of replicates.
 
 ### Denoise()
