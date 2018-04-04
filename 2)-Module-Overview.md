@@ -6,6 +6,10 @@ Modules starting with **U** are relying on [Usearch](http://drive5.com/usearch/)
 ### Empty_folder()
 * Generates an empty folder, in which in the `_data` section files can be placed. This is useful if you want to for example process data that is already demultiplexed or pool data from several runs.
 
+### Remove_last_folder()
+* You can remove the last generated folder and also remove it's entry from the log file (e.g. if there was a mistake and you want to rerun the analysis)
+* By setting `DoAsk=F` you can delete the folder without requiring confirmation (Dangerous!). Can be useful if you run several iterations with a loop and just want to grab the output file of each.
+
 ### Demultiplexing_shifted()
 * Demultiplex one or several Illumina metabarcoding datasets using inline fusion primer derived tags.
 * Includes tagging tables for commonly used primer sets at Leeselab (`tags="BF_BR"`).
